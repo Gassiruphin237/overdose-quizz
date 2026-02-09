@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "question": "Quel est le surnom de l'équipe nationale de football du Cameroun ?",
+    "options": ["Les Éléphants", "Les Lions Indomptables", "Les Aigles", "Les Léopards"],
+    "answer": "Les Lions Indomptables",
+    "difficulty": "Facile"
+  },
+  {
+    "id": 2,
+    "question": "Quelle est la capitale politique du Cameroun ?",
+    "options": ["Douala", "Garoua", "Yaoundé", "Bafoussam"],
+    "answer": "Yaoundé",
+    "difficulty": "Facile"
+  },
+  {
+    "id": 3,
+    "question": "En quelle année le Cameroun a-t-il accédé à l'indépendance (partie sous administration française) ?",
+    "options": ["1958", "1960", "1961", "1972"],
+    "answer": "1960",
+    "difficulty": "Moyen"
+  },
+  {
+    "id": 4,
+    "question": "Quel est le point culminant du Cameroun ?",
+    "options": ["Mont Mandara", "Mont Cameroun", "Mont Kala", "Mont Oku"],
+    "answer": "Mont Cameroun",
+    "difficulty": "Facile"
+  },
+  {
+    "id": 5,
+    "question": "Comment appelle-t-on les habitants de la ville de Douala ?",
+    "options": ["Les Doualais", "Les Citadins", "Les Doualaisiens", "Les Boyas"],
+    "answer": "Les Doualais",
+    "difficulty": "Facile"
+  },
+  {
+    "id": 6,
+    "question": "Quelle est la monnaie utilisée au Cameroun ?",
+    "options": ["Naira", "Franc CFA", "Dollar", "Cedi"],
+    "answer": "Franc CFA",
+    "difficulty": "Facile"
+  },
+  {
+    "id": 7,
+    "question": "Qui a écrit les paroles de l'hymne national du Cameroun ?",
+    "options": ["Manu Dibango", "René Jam Afane", "Samuel Eto'o", "Eza Boto"],
+    "answer": "René Jam Afane",
+    "difficulty": "Difficile"
+  },
+  {
+    "id": 8,
+    "question": "Quel fleuve est le plus long à l'intérieur du territoire camerounais ?",
+    "options": ["La Sanaga", "Le Wouri", "Le Nyong", "Le Logone"],
+    "answer": "La Sanaga",
+    "difficulty": "Moyen"
+  },
+  {
+    "id": 9,
+    "question": "Quelle ville est célèbre pour son festival 'Ngondo' ?",
+    "options": ["Kribi", "Limbe", "Douala", "Ebolowa"],
+    "answer": "Douala",
+    "difficulty": "Moyen"
+  },
+  {
+    "id": 10,
+    "question": "Le célèbre musicien Manu Dibango jouait principalement de quel instrument ?",
+    "options": ["Guitare", "Piano", "Saxophone", "Batterie"],
+    "answer": "Saxophone",
+    "difficulty": "Facile"
+  },
+  {
+    "id": 11,
+    "question": "Combien de régions compte le Cameroun ?",
+    "options": ["8", "10", "12", "7"],
+    "answer": "10",
+    "difficulty": "Facile"
+  },
+  {
+    "id": 12,
+    "question": "Quelle région est le chef-lieu de la culture de l'herbe et des chefferies traditionnelles ?",
+    "options": ["Littoral", "Ouest", "Sud", "Extrême-Nord"],
+    "answer": "Ouest",
+    "difficulty": "Moyen"
+  },
+  {
+    "id": 13,
+    "question": "Quel est le plat national le plus célèbre du Cameroun ?",
+    "options": ["Le Ndolé", "L'Eru", "Le Taro", "Le Koki"],
+    "answer": "Le Ndolé",
+    "difficulty": "Facile"
+  },
+  {
+    "id": 14,
+    "question": "Dans quelle ville se trouve le 'Port autonome de Kribi' ?",
+    "options": ["Douala", "Kribi", "Limbe", "Tiko"],
+    "answer": "Kribi",
+    "difficulty": "Facile"
+  },
+  {
+    "id": 15,
+    "question": "Quel footballeur camerounais a remporté 4 fois le titre de Ballon d'Or africain ?",
+    "options": ["Roger Milla", "Samuel Eto'o", "Patrick Mboma", "Thomas Nkono"],
+    "answer": "Samuel Eto'o",
+    "difficulty": "Facile"
+  },
+  {
+    "id": 16,
+    "question": "Quelle est la langue officielle du Cameroun ?",
+    "options": ["Français", "Anglais", "Français et Anglais", "Français, Anglais et Fulfulde"],
+    "answer": "Français et Anglais",
+    "difficulty": "Facile"
+  },
+  {
+    "id": 17,
+    "question": "Quel est le surnom de la ville de Yaoundé ?",
+    "options": ["La cité capitale", "La ville aux sept collines", "La cité balnéaire", "Le pôle économique"],
+    "answer": "La ville aux sept collines",
+    "difficulty": "Moyen"
+  },
+  {
+    "id": 18,
+    "question": "Quel célèbre écrivain camerounais a écrit 'Le Vieux Nègre et la Médaille' ?",
+    "options": ["Mongo Beti", "Ferdinand Oyono", "Calixte Beyala", "Patrice Nganang"],
+    "answer": "Ferdinand Oyono",
+    "difficulty": "Difficile"
+  },
+  {
+    "id": 19,
+    "question": "Le parc national de Waza se trouve dans quelle région ?",
+    "options": ["Nord", "Adamaoua", "Extrême-Nord", "Est"],
+    "answer": "Extrême-Nord",
+    "difficulty": "Moyen"
+  },
+  {
+    "id": 20,
+    "question": "En quelle année a eu lieu la réunification du Cameroun ?",
+    "options": ["1960", "1961", "1972", "1984"],
+    "answer": "1961",
+    "difficulty": "Difficile"
+  }
+]
